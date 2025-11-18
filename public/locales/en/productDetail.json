@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Product Details",
+    "editTitle": "Edit Item",
+    "fields": {
+        "quantity": "Quantity",
+        "notes": "Notes (Optional)"
+    },
+    "button": {
+        "addToCart": "Add to Cart",
+        "updateCart": "Update Item"
+    }
+}

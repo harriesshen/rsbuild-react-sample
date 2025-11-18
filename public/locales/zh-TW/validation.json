@@ -1,0 +1,16 @@
+{
+    "required": {
+        "field": "此欄位為必填",
+        "lastName": "姓氏為必填",
+        "firstName": "名稱為必填",
+        "email": "Email 為必填"
+    },
+    "invalid": {
+        "email": "請輸入有效的 Email",
+        "number": "必須是數字",
+        "integer": "必須是整數"
+    },
+    "min": {
+        "quantity": "數量至少為 1"
+    }
+}

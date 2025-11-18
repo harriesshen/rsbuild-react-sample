@@ -1,0 +1,14 @@
+{
+    "title": "您的購物車",
+    "emptyMessage": "您的購物車是空的。",
+    "item": {
+        "notesPrefix": "備註:",
+        "quantityPrefix": "數量:"
+    },
+    "button": {
+        "edit": "編輯",
+        "delete": "刪除",
+        "clearCart": "清空購物車",
+        "checkout": "前往結帳"
+    }
+}

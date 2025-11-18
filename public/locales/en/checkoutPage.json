@@ -1,0 +1,19 @@
+{
+    "title": "Checkout",
+    "customerInfo": "Customer Information",
+    "orderSummary": "Order Summary",
+    "button": {
+        "submitOrder": "Confirm & Place Order"
+    },
+    "alert": {
+        "orderSuccess": "Thank you for your order!"
+    },
+    "label": {
+        "lastName": "Last Name",
+        "firstName": "First Name",
+        "email": "Email",
+        "phone": "Phone (Optional)"
+    },
+    "total": "Total",
+    "quantity": "Quantity"
+}

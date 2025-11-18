@@ -1,0 +1,22 @@
+{
+    "loading": "載入中...",
+    "nav": {
+        "storeName": "MyStore",
+        "cartAriaLabel": "查看購物車"
+    },
+    "footer": {
+        "copyright": "© 2025 簡易購物網站"
+    },
+    "button": {
+        "remove": "移除",
+        "edit": "編輯",
+        "cancel": "取消",
+        "save": "儲存變更"
+    },
+    "label": {
+        "quantity": "數量",
+        "notes": "備註",
+        "notesOptional": "備註 (選填)",
+        "total": "總計"
+    }
+}

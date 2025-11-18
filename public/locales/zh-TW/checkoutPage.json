@@ -1,0 +1,19 @@
+{
+    "title": "結帳",
+    "customerInfo": "客戶資訊",
+    "orderSummary": "訂單摘要",
+    "button": {
+        "submitOrder": "確認並送出訂單"
+    },
+    "alert": {
+        "orderSuccess": "感謝您的訂購！"
+    },
+    "label": {
+        "lastName": "姓氏",
+        "firstName": "名稱",
+        "email": "電子郵件",
+        "phone": "電話 (選填)"
+    },
+    "total": "總計",
+    "quantity": "數量"
+}

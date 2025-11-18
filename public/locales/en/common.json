@@ -1,0 +1,22 @@
+{
+    "loading": "Loading...",
+    "nav": {
+        "storeName": "MyStore",
+        "cartAriaLabel": "View Shopping Cart"
+    },
+    "footer": {
+        "copyright": "© 2025 Simple Store"
+    },
+    "button": {
+        "remove": "Remove",
+        "edit": "Edit",
+        "cancel": "Cancel",
+        "save": "Save Changes"
+    },
+    "label": {
+        "quantity": "Quantity",
+        "notes": "Notes",
+        "notesOptional": "Notes (Optional)",
+        "total": "Total"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "pageTitle": "商品詳細資料",
+    "editTitle": "編輯商品",
+    "fields": {
+        "quantity": "數量",
+        "notes": "備註 (選填)"
+    },
+    "button": {
+        "addToCart": "加入購物車",
+        "updateCart": "確認變更"
+    }
+}

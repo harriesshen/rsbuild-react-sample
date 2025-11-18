@@ -1,0 +1,14 @@
+{
+    "title": "Your Shopping Cart",
+    "emptyMessage": "Your cart is empty.",
+    "item": {
+        "notesPrefix": "Notes:",
+        "quantityPrefix": "Qty:"
+    },
+    "button": {
+        "edit": "Edit",
+        "delete": "Delete",
+        "clearCart": "Clear Cart",
+        "checkout": "Proceed to Checkout"
+    }
+}
